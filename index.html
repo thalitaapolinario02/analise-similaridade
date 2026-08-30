@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Análise de Similaridade Textual</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>Análise de Similaridade Textual</h1>
+
+        <p class="descricao">
+            Compare dois documentos por meio da análise de similaridade
+            lexical utilizando o índice de Jaccard.
+        </p>
+
+
+        <!-- DOCUMENTOS -->
+
+        <section class="documentos">
+
+            <!-- DOCUMENTO 1 -->
+
+            <div class="documento">
+
+                <h2>Documento 1</h2>
+
+                <label for="textoA">
+                    Digite ou cole o texto:
+                </label>
+
+                <textarea
+                    id="textoA"
+                    placeholder="Digite ou cole o primeiro texto aqui..."></textarea>
+
+                <br><br>
+
+                <label for="arquivoA">
+                    Ou selecione um arquivo .txt:
+                </label>
+
+                <input
+                    type="file"
+                    id="arquivoA"
+                    accept=".txt,text/plain">
+
+                <p
+                    id="nomeArquivoA"
+                    class="nome-arquivo">
+                    Nenhum arquivo selecionado.
+                </p>
+
+            </div>
+
+
+            <!-- DOCUMENTO 2 -->
+
+            <div class="documento">
+
+                <h2>Documento 2</h2>
+
+                <label for="textoB">
+                    Digite ou cole o texto:
+                </label>
+
+                <textarea
+                    id="textoB"
+                    placeholder="Digite ou cole o segundo texto aqui..."></textarea>
+
+                <br><br>
+
+                <label for="arquivoB">
+                    Ou selecione um arquivo .txt:
+                </label>
+
+                <input
+                    type="file"
+                    id="arquivoB"
+                    accept=".txt,text/plain">
+
+                <p
+                    id="nomeArquivoB"
+                    class="nome-arquivo">
+                    Nenhum arquivo selecionado.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- AÇÕES -->
+
+        <div class="acoes">
+
+            <button
+                id="btnComparar"
+                type="button">
+                Comparar documentos
+            </button>
+
+            <button
+                id="btnNovaComparacao"
+                type="button">
+                Nova comparação
+            </button>
+
+        </div>
+
+
+        <!-- RESULTADO -->
+
+        <section class="resultado">
+
+            <h2>Resultado da Comparação</h2>
+
+            <p id="resultado">
+                Insira os dois documentos para realizar a comparação.
+            </p>
+
+
+            <!-- ÍNDICE DE SIMILARIDADE -->
+
+            <div class="indice">
+
+                <strong>
+                    Índice de similaridade
+                </strong>
+
+                <span id="percentual">
+                    -
+                </span>
+
+            </div>
+
+
+            <!-- DETALHES DO CÁLCULO -->
+
+            <div
+                id="detalhesResultado"
+                class="detalhes">
+
+                <div class="detalhe">
+
+                    <strong>
+                        Palavras em comum
+                    </strong>
+
+                    <span id="palavrasComuns">
+                        -
+                    </span>
+
+                </div>
+
+
+                <div class="detalhe">
+
+                    <strong>
+                        Documento 1
+                    </strong>
+
+                    <span id="palavrasDocumentoA">
+                        -
+                    </span>
+
+                </div>
+
+
+                <div class="detalhe">
+
+                    <strong>
+                        Documento 2
+                    </strong>
+
+                    <span id="palavrasDocumentoB">
+                        -
+                    </span>
+
+                </div>
+
+
+                <div class="detalhe">
+
+                    <strong>
+                        União dos conjuntos
+                    </strong>
+
+                    <span id="palavrasUniao">
+                        -
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="termos-comuns">
+
+                <strong>
+                    Termos encontrados em comum:
+                </strong>
+
+                <p id="listaTermosComuns">
+                    Nenhum termo identificado.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT GERADO PELO TYPESCRIPT -->
+
+    <script
+        type="module"
+        src="./dist/main.js">
+    </script>
+
+</body>
+
+</html>
